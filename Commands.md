@@ -13,7 +13,7 @@ Since they use symbolic link generated at the installation, there are available 
 
 # [[/pi/ Raspberry Pi|/pi/]]
 * backup : Launch custom backup script /boot/piget/projects/backup.sh 
-* ledBlink : Blink the green led blink on the Raspberry Pi
+* ledBlink : Blink the green led on the Raspberry Pi
 * ledOff : Turn off the green led on the Raspberry Pi
 * ledReset : Green led follow sd cards disk activity again
 * name : Change the name of your Raspberry Pi on the network and disable sharing (modify samba/avahi/hostname/hosts)

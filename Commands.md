@@ -11,7 +11,7 @@ Since they use symbolic link generated at the installation, there are available 
 * *wifi* : Connect to a wifi network without knowing his SSID
 * wifiFixSlow : Small fixes find on the internet for wifi issues
 
-[[/pi/|/pi/ Raspberry Pi]]
+[[/pi/ Raspberry Pi|/pi/]]
 * backup : Launch custom backup script /boot/piget/projects/backup.sh 
 * ledBlink : Blink the green led blink on the Raspberry Pi
 * ledOff : Turn off the green led on the Raspberry Pi
@@ -28,7 +28,7 @@ Since they use symbolic link generated at the installation, there are available 
 * timeZone : set TimeZone
 * update : unattended update to apt-get/piget/firmware/wiringPi
 
-[[/show/|/show/ gui/information]]
+[[/show/ gui/information|/show/]]
 Color are made available thanks to /root/.bashrc   
 $GREEN/$BLACK/$NORMAL/$BLUE/$PICOLOR/$INFO/$OK/$WARN/$ERR   
 
@@ -61,6 +61,6 @@ $GREEN/$BLACK/$NORMAL/$BLUE/$PICOLOR/$INFO/$OK/$WARN/$ERR
 * **usageDescription** : Display an description line
 * **usageReturn** : Display an return variable line
 
-[[/string/|/string/ String/Text file manipulation]
+[[/string/ String/Text file manipulation|/string/|]
 
-[[/system/|/system/ system commands]]
+[[/system/ system commands|/system/]]

@@ -61,6 +61,6 @@ $GREEN/$BLACK/$NORMAL/$BLUE/$PICOLOR/$INFO/$OK/$WARN/$ERR
 * **usageDescription** : Display an description line
 * **usageReturn** : Display an return variable line
 
-# [[/string/ | /string/ String/Text file manipulation]
+# [[/string/ | /string/ String/Text file manipulation]]
  
 # [[/system/ system commands|/system/]]
